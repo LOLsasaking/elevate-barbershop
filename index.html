@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELEVATE Barber Shop — Premium Cuts & Shaves</title>
+  <meta name="description" content="ELEVATE Barber Shop — premium cuts, fades, beard work and hot-towel shaves. Est. 2020." />
+  <link rel="icon" href="/media/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body class="bg-ink text-cream font-body antialiased">
+
+  <!-- ===== Fixed falling-clippers video background (behind everything below hero) ===== -->
+  <div id="bg" aria-hidden="true">
+    <video id="bgVideo" autoplay muted loop playsinline preload="auto" poster="/media/clippers-poster.jpg">
+      <source src="/media/clippers.webm" type="video/webm" />
+      <source src="/media/clippers.mp4" type="video/mp4" />
+    </video>
+    <div class="bg-overlay"></div>
+  </div>
+
+  <!-- ===== Navigation ===== -->
+  <header id="nav">
+    <a href="#hero" class="nav-logo" data-scroll>
+      <img src="/media/logo.png" alt="ELEVATE Barber Shop" />
+    </a>
+    <nav class="nav-links">
+      <a href="#services" data-scroll>Services</a>
+      <a href="#work" data-scroll>Transformations</a>
+      <a href="#reviews" data-scroll>Reviews</a>
+      <a href="#about" data-scroll>About</a>
+      <a href="#contact" data-scroll>Contact</a>
+    </nav>
+    <a href="#contact" data-scroll class="nav-cta">Book now</a>
+  </header>
+
+  <!-- ===== HERO : WebGL before/after water reveal ===== -->
+  <section id="hero">
+    <canvas id="reveal"></canvas>
+    <div class="hero-grad"></div>
+
+    <div class="hero-content">
+      <img src="/media/logo.png" alt="ELEVATE Barber Shop" class="hero-logo" />
+      <p class="hero-kicker">Premium Quality · Est. 2020</p>
+      <h1 class="hero-title">Walk in. <span>Elevate.</span></h1>
+      <p class="hero-sub">Precision cuts, sharp fades and clean shaves.<br />Move your cursor across the chair — see the difference.</p>
+    </div>
+
+    <div class="hero-hint">
+      <span class="dot"></span> Hover the photo to reveal the cut
+    </div>
+    <a href="#services" data-scroll class="hero-scroll" aria-label="Scroll down">
+      <span></span> Scroll
+    </a>
+  </section>
+
+  <!-- ===== Everything below scrolls over the falling clippers ===== -->
+  <main id="content">
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">The Menu</p>
+        <h2 class="section-title">Services &amp; Pricing</h2>
+        <p class="section-lead">Every visit includes a consultation, hot towel and a finish that lasts. Walk-ins welcome, appointments preferred.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Signature Cut</h3><span class="price">$35</span></div>
+          <p>Tailored cut, wash &amp; style. Built around your hair and your face.</p>
+        </article>
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Skin Fade</h3><span class="price">$40</span></div>
+          <p>Razor-sharp fade blended to the skin, finished crisp.</p>
+        </article>
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Beard Trim &amp; Shape</h3><span class="price">$20</span></div>
+          <p>Line-up, shape and condition. Hot towel included.</p>
+        </article>
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Hot Towel Shave</h3><span class="price">$30</span></div>
+          <p>Traditional straight-razor shave. The old-school ritual.</p>
+        </article>
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Cut + Beard</h3><span class="price">$50</span></div>
+          <p>The full reset — signature cut paired with beard sculpting.</p>
+        </article>
+        <article class="svc reveal-up">
+          <div class="svc-row"><h3>Kids Cut <em>(u/12)</em></h3><span class="price">$25</span></div>
+          <p>Patient, friendly cuts for the next generation.</p>
+        </article>
+      </div>
+      <p class="svc-note reveal-up">Prices are placeholders — swap them for your real menu anytime.</p>
+    </section>
+
+    <!-- TRANSFORMATIONS / GALLERY -->
+    <section id="work" class="section">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Before / After</p>
+        <h2 class="section-title">Transformations</h2>
+        <p class="section-lead">Hover any card to see the before. The chair does the rest.</p>
+      </div>
+
+      <div class="work-grid">
+        <figure class="ba reveal-up">
+          <img class="ba-after" src="/media/after.jpg" alt="After the cut" loading="lazy" decoding="async" />
+          <img class="ba-before" src="/media/before.jpg" alt="Before the cut" loading="lazy" decoding="async" />
+          <figcaption><span>Hover</span> The Full Reset</figcaption>
+        </figure>
+        <figure class="ba reveal-up">
+          <img class="ba-after" src="/media/after.jpg" alt="After the cut" loading="lazy" decoding="async" />
+          <img class="ba-before" src="/media/before.jpg" alt="Before the cut" loading="lazy" decoding="async" />
+          <figcaption><span>Hover</span> Skin Fade &amp; Beard</figcaption>
+        </figure>
+        <figure class="ba reveal-up">
+          <img class="ba-after" src="/media/after.jpg" alt="After the cut" loading="lazy" decoding="async" />
+          <img class="ba-before" src="/media/before.jpg" alt="Before the cut" loading="lazy" decoding="async" />
+          <figcaption><span>Hover</span> Signature Style</figcaption>
+        </figure>
+      </div>
+      <p class="svc-note reveal-up">Drop more before/after pairs into <code>/public/media</code> to grow the wall.</p>
+    </section>
+
+    <!-- REVIEWS -->
+    <section id="reviews" class="section">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Word of Mouth</p>
+        <h2 class="section-title">What the chair hears</h2>
+        <p class="section-lead">Straight talk from the people who sit down and walk out sharper.</p>
+      </div>
+      <div class="reviews-grid">
+        <figure class="rev reveal-up">
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Best skin fade I've had, full stop. Booked once, never went anywhere else. The hot towel finish is worth it alone."</blockquote>
+          <figcaption>Marcus T. · Regular since 2021</figcaption>
+        </figure>
+        <figure class="rev reveal-up">
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"Walked in scruffy before a wedding, walked out a different man. They actually listen to what you want."</blockquote>
+          <figcaption>Daniel R. · Cut + Beard</figcaption>
+        </figure>
+        <figure class="rev reveal-up">
+          <div class="rev-stars" aria-hidden="true">★★★★★</div>
+          <blockquote>"My boy used to hate haircuts. Now he asks to come back. Patient, friendly, sharp every time."</blockquote>
+          <figcaption>Priya N. · Kids Cut</figcaption>
+        </figure>
+      </div>
+      <p class="svc-note reveal-up">Placeholder reviews — swap them for your real Google or Instagram testimonials anytime.</p>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="about-grid">
+        <div class="about-copy reveal-up">
+          <p class="eyebrow">Our Story</p>
+          <h2 class="section-title">Sharp since day one.</h2>
+          <p>ELEVATE opened its doors in 2020 with one obsession: the perfect finish. No rushed cuts, no guesswork — just skilled hands, a clean chair and a result you wear with confidence.</p>
+          <p>From skin fades to straight-razor shaves, every service is a craft. Come for the cut, stay for the ritual.</p>
+          <div class="stats">
+            <div><strong data-count="5">0</strong><span>Years in the chair</span></div>
+            <div><strong data-count="12000" data-suffix="+">0</strong><span>Cuts delivered</span></div>
+            <div><strong data-count="4.9" data-decimals="1">0</strong><span>Average rating</span></div>
+          </div>
+        </div>
+        <div class="about-card reveal-up">
+          <img src="/media/logo.png" alt="ELEVATE crest" loading="lazy" decoding="async" />
+          <p class="quote">"Premium Quality. Cuts &amp; Shaves."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head reveal-up">
+        <p class="eyebrow">Visit / Book</p>
+        <h2 class="section-title">Come get fresh.</h2>
+        <p class="section-lead">Tap to call or message — we'll lock in your slot.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <div class="ci-row"><h4>Hours</h4>
+            <p>Mon – Fri · 9am – 8pm<br />Saturday · 9am – 6pm<br />Sunday · Closed</p>
+          </div>
+          <div class="ci-row"><h4>Find us</h4>
+            <p>123 Example Street<br />Your City, 00000</p>
+          </div>
+          <div class="ci-row"><h4>Direct</h4>
+            <p>+1 (555) 123-4567<br />hello@elevatebarber.com</p>
+          </div>
+        </div>
+
+        <div class="contact-cta reveal-up">
+          <h3>Ready when you are.</h3>
+          <p>Fastest way to book is a quick message.</p>
+          <div class="cta-buttons">
+            <a class="btn btn-gold" href="https://wa.me/15551234567?text=Hi%20ELEVATE%2C%20I'd%20like%20to%20book%20a%20cut" target="_blank" rel="noopener">
+              WhatsApp us
+            </a>
+            <a class="btn btn-outline" href="tel:+15551234567">Call the shop</a>
+          </div>
+          <p class="tiny">Numbers &amp; address are placeholders — update in <code>index.html</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <img src="/media/logo.png" alt="ELEVATE Barber Shop" loading="lazy" decoding="async" />
+      <p>© <span id="year"></span> ELEVATE Barber Shop · Premium Cuts &amp; Shaves</p>
+      <p class="credits">Crafted with WebGL, GSAP &amp; Lenis.</p>
+    </footer>
+  </main>
+
+  <!-- Floating WhatsApp / call -->
+  <a class="fab" href="https://wa.me/15551234567?text=Hi%20ELEVATE%2C%20I'd%20like%20to%20book%20a%20cut" target="_blank" rel="noopener" aria-label="Message us on WhatsApp">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.6 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.3-.4A9.7 9.7 0 016.2 15C6.2 9.6 10.6 5.2 16 5.2S25.8 9.6 25.8 15 21.4 24.8 16 24.8zm5.4-7.3c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 01-2.4-1.5 9 9 0 01-1.6-2c-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4a3.4 3.4 0 00-1 2.5 5.9 5.9 0 001.2 3.1c.2.2 2.6 4 6.4 5.6 2.4 1 3.3 1 4.5.9.7-.1 1.8-.7 2.1-1.5.3-.7.3-1.4.2-1.5l-.5-.2z"/></svg>
+  </a>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
